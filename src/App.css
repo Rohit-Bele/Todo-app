@@ -1,0 +1,134 @@
+/* App.css with colors */
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #00000092, #0f1725);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+/* Main wrapper */
+.main_container {
+  background: #1e1f28;
+  padding: 25px 30px;
+  border-radius: 14px;
+  box-shadow: 1 10px 25px rgba(203, 241, 237, 0.757);
+  width: 420px;
+  max-width: 100%;
+  color: #fff;
+}
+
+/* Header */
+.main_container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #00d4ff;
+  font-size: 28px;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+/* Form inputs */
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #555;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #2a2b38;
+  color: #fff;
+  transition: border 0.2s, background 0.2s;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #aaa;
+}
+
+input:focus, textarea:focus {
+  border-color: #00d4ff;
+  outline: none;
+  background: #33334a;
+}
+
+/* Add Task Button */
+button.add {
+  width: 100%;
+  padding: 10px 16px;
+  background: linear-gradient(90deg, #00d4ff, #0066ff);
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.1s, filter 0.2s;
+}
+
+button.add:hover {
+  filter: brightness(1.15);
+  transform: translateY(-1px);
+}
+
+/* Todo List */
+ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;  /* pushes Done button to right */
+  align-items: center;
+  background: #2b2c3b;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  border-left: 5px solid #00d4ff;
+  transition: transform 0.1s, box-shadow 0.2s;
+}
+
+li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+/* Title + description */
+li strong {
+  display: block;
+  font-size: 16px;
+  color: #00ffff;
+  margin-bottom: 2px;
+}
+
+li span {
+  font-size: 13px;
+  color: #ccc;
+}
+
+/* Done button style */
+li button {
+  background: #28a745;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+li button:hover {
+  background: #218838;
+  transform: translateY(-1px);
+}
